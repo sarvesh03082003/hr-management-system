@@ -1,0 +1,57 @@
+.attendance-container {
+  padding: 20px;
+  background: #f9fafb;
+  min-height: 80vh;
+  font-family: "Inter", sans-serif;
+}
+
+.attendance-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.attendance-container th,
+.attendance-container td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.attendance-container th {
+  background-color: #eef2ff;
+  font-weight: 600;
+}
+
+.attendance-container tr:hover {
+  background-color: #f3f4f6;
+  transition: 0.2s;
+}
+
+.attendance-container select {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+}
+
+.attendance-container button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.attendance-container button:hover {
+  background-color: #4f46e5;
+  transition: 0.2s;
+}

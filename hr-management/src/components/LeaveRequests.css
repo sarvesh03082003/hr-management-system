@@ -1,0 +1,67 @@
+
+.leave-container {
+  padding: 20px;
+  background: #f9fafb;
+  min-height: 80vh;
+  font-family: "Inter", sans-serif;
+}
+.leave-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.leave-container th,
+.leave-container td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.leave-container th {
+  background-color: #dbeafe;
+  font-weight: 600;
+}
+
+.leave-container tr:hover {
+  background-color: #f3f4f6;
+  transition: 0.2s;
+}
+
+.leave-container input[type="text"] {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #d1d5db;
+  width: 100%;
+  box-sizing: border-box;
+}
+.leave-container button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.leave-container button:first-child {
+  background-color: #10b981; 
+  color: white;
+}
+
+.leave-container button:first-child:hover {
+  background-color: #059669;
+}
+
+.leave-container button:last-child {
+  background-color: #ef4444; 
+  color: white;
+}
+
+.leave-container button:last-child:hover {
+  background-color: #b91c1c;
+}

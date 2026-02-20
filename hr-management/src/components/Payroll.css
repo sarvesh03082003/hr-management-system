@@ -1,0 +1,115 @@
+h2 {
+  font-size: 2rem;
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  display: block;
+  width: 250px;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #2980b9;
+}
+
+input[disabled] {
+  background-color: #ecf0f1;
+  color: #2c3e50;
+  font-weight: bold;
+  cursor: not-allowed;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1e8449;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.filters select,
+.filters input[type="month"] {
+  width: 200px;
+}
+
+.payroll-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.payroll-table th,
+.payroll-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.payroll-table th {
+  background-color: #2980b9;
+  color: #fff;
+}
+
+.payroll-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.payroll-table tr:hover {
+  background-color: #d1e7f7;
+  cursor: pointer;
+}
+.payroll-table td button {
+  margin-right: 8px;
+}
+
+.payroll-table td button:last-child {
+  margin-right: 0; 
+}
+
+@media (max-width: 600px) {
+  input,
+  select {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .filters select,
+  .filters input[type="month"] {
+    width: 100%;
+  }
+
+  .payroll-table th,
+  .payroll-table td {
+    font-size: 0.85rem;
+    padding: 6px;
+  }
+}

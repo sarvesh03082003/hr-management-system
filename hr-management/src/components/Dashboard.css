@@ -1,0 +1,46 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+.topbar {
+  position: fixed;
+  width: 95%;
+  height: 60px;
+  background: #b4b4b1;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.sidebar {
+  margin-top: 60px;
+  width: 220px;
+  background: #f1f5f9;
+  padding: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.content {
+  margin-top: 60px;
+  padding: 30px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.employee-form input {
+  display: block;
+  margin-bottom: 10px;
+  width: 100%;
+  padding: 8px;
+}
+
+
+

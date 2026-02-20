@@ -1,0 +1,96 @@
+.add-employee * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.add-employee .page {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f4f6fb, #e9ecf3);
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.add-employee .card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 1000px;
+  padding: 30px 35px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.add-employee .card h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #1f2937;
+}
+
+.add-employee .subtitle {
+  margin: 5px 0 25px;
+  color: #6b7280;
+}
+
+.add-employee h3 {
+  margin: 30px 0 15px;
+  font-size: 18px;
+  color: #374151;
+  border-left: 4px solid #6366f1;
+  padding-left: 10px;
+}
+
+.add-employee .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.add-employee input,
+.add-employee textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+.add-employee input:focus,
+.add-employee textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+.add-employee textarea {
+  margin-top: 15px;
+  min-height: 90px;
+  resize: vertical;
+}
+.add-employee input[type="file"] {
+  padding: 8px;
+  background: #f9fafb;
+  cursor: pointer;
+}
+.add-employee button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.add-employee button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px rgba(79, 70, 229, 0.3);
+}
+
+@media (max-width: 600px) {
+  .add-employee .card {
+    padding: 25px;
+  }
+}
